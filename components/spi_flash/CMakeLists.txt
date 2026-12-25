@@ -24,6 +24,7 @@ else()
         "spi_flash_chip_mxic.c"
         "spi_flash_chip_gd.c"
         "spi_flash_chip_winbond.c"
+        "spi_flash_chip_py25q256hb.c"
         "spi_flash_chip_boya.c"
         "spi_flash_chip_mxic_opi.c"
         "spi_flash_chip_th.c"
